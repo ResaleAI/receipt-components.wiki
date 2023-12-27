@@ -39,6 +39,12 @@ The root level node for receipts. This node takes care of set up like initializi
 This node takes no props.
 
 ## Scale
+Scales the width and height of children.
+
+| Prop name | Description | Possible values | Default |
+| -- | -- | -- | -- |
+| width | Scales the width of children | `[1, 5]` | `undefined` |
+| height | Scales the height of children | `[1, 5]` | `undefined` |
 
 ## Smooth
 Smooths the text printed by the receipt printer
