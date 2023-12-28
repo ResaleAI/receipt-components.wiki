@@ -1,3 +1,5 @@
+# Preinstalled Nodes
+
 ## Align
 Specifies how all of its children should be aligned.
 
@@ -52,6 +54,8 @@ Smooths the text printed by the receipt printer
 This node takes no props.
 
 ## Text
+
+# Node plugins
 
 ***
 
