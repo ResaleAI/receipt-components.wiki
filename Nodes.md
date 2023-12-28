@@ -52,3 +52,7 @@ Smooths the text printed by the receipt printer
 This node takes no props.
 
 ## Text
+
+***
+
+Don't see a node for a printer feature you need? [Open an issue](https://github.com/ResaleAI/receipt-components/issues/new) and request we add it! 
